@@ -4,8 +4,6 @@ Este proyecto es la **capa visual e interactiva** de la plataforma HR Tech. Es l
 
 No es solo una interfaz: es una experiencia moderna, rápida y optimizada que traduce datos complejos en decisiones claras.
 
----
-
 ## 🌟 Características Principales
 
 * ⚡ **Experiencia Ultra Rápida:** Navegación fluida sin recargas gracias a una arquitectura SPA (Single Page Application). *(React + Vite)*
@@ -20,8 +18,6 @@ No es solo una interfaz: es una experiencia moderna, rápida y optimizada que tr
 
 * 🧩 **Arquitectura Escalable:** Componentes reutilizables y estructura modular.
 
----
-
 ## 🛠️ Stack Tecnológico
 
 * **Core:** React + TypeScript  
@@ -30,8 +26,6 @@ No es solo una interfaz: es una experiencia moderna, rápida y optimizada que tr
 * **Componentes UI:** shadcn/ui + lucide-react  
 * **Routing:** React Router DOM  
 * **Linting:** ESLint + TypeScript ESLint  
-
----
 
 ## 🧠 Integración con el Backend
 
