@@ -1,73 +1,52 @@
-# React + TypeScript + Vite
+# 🎨 HR Tech Frontend - Plataforma Inteligente de Recursos Humanos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es la **capa visual e interactiva** de la plataforma HR Tech. Es la interfaz con la que los usuarios (empleados, HR, CEO) interactúan para gestionar información, visualizar datos clave y aprovechar el poder del sistema de Inteligencia Artificial integrado en el backend.
 
-Currently, two official plugins are available:
+No es solo una interfaz: es una experiencia moderna, rápida y optimizada que traduce datos complejos en decisiones claras.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🌟 Características Principales
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* ⚡ **Experiencia Ultra Rápida:** Navegación fluida sin recargas gracias a una arquitectura SPA (Single Page Application). *(React + Vite)*
 
-## Expanding the ESLint configuration
+* 🎯 **Interfaz Moderna y Profesional:** Diseño limpio, responsivo y alineado a estándares actuales. *(Tailwind CSS + shadcn/ui)*
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* 🔐 **Autenticación Segura Integrada:** Manejo de sesiones mediante JWT consumiendo el backend.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+* 📊 **Visualización de Datos:** Presentación clara de empleados, sueldos y reportes.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+* 🧠 **Integración con IA:** Consumo de insights generados por Gemini (análisis y recomendaciones).
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+* 🧩 **Arquitectura Escalable:** Componentes reutilizables y estructura modular.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🛠️ Stack Tecnológico
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+* **Core:** React + TypeScript  
+* **Build Tool:** Vite  
+* **Estilos:** Tailwind CSS  
+* **Componentes UI:** shadcn/ui + lucide-react  
+* **Routing:** React Router DOM  
+* **Linting:** ESLint + TypeScript ESLint  
+
+---
+
+## 🧠 Integración con el Backend
+
+El frontend consume la API REST del backend para operar:
+
+* Comunicación vía HTTP (JSON)
+* Autenticación con JWT (en cada request protegida)
+* Consumo de endpoints:
+  - Empleados
+  - Sueldos
+  - Reportes
+  - Insights de IA
+
+### Flujo general:
+
+> 🏢 Backend = Motor + Cerebro  
+> 🎨 Frontend = Interfaz + Experiencia  
+> 🌐 Resultado = Plataforma web completa de RRHH
