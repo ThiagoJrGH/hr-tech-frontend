@@ -14,7 +14,7 @@ const MainLayout = () => {
 
   return (
     <div className="min-h-screen bg-slate-100 flex">
-      <aside className="w-72 bg-slate-900 text-white flex flex-col">
+      <aside className="w-72 bg-slate-900 text-white flex flex-col fixed top-0 left-0 h-screen z-20">
         <div className="h-20 px-6 flex items-center border-b border-slate-800">
           <div>
             <p className="text-xs uppercase tracking-wider text-slate-400">Plataforma</p>
@@ -74,7 +74,7 @@ const MainLayout = () => {
         </div>
       </aside>
 
-      <main className="flex-1 min-w-0">
+      <main className="flex-1 min-w-0 ml-72">
         <div className="mx-auto max-w-7xl px-6 py-8">
           <Outlet />
         </div>

@@ -379,9 +379,9 @@ const Dashboard = () => {
         ) : null}
 
         {!isLoading && errorMessage.length === 0 ? (
-          <div className="overflow-x-auto">
+          <div className="overflow-auto max-h-[700px]">
             <table className="min-w-full text-sm">
-              <thead className="bg-slate-50">
+              <thead className="bg-slate-50 sticky top-0 z-10">
                 <tr className="text-left text-slate-600">
                   <th className="px-5 py-3 font-semibold">ID</th>
                   <th className="px-5 py-3 font-semibold">Nombre</th>
